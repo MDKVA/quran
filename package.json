@@ -1,0 +1,20 @@
+{
+  "name": "@mdkva/quran",
+  "version": "1.0.0",
+  "description": "The DataSet of the Holy Quran.",
+  "keywords": [
+    "quran",
+    "islam",
+    "guidance",
+    "peace"
+  ],
+  "author": {
+    "name": "M. Danyal Kayani",
+    "email": "Danyal@MDKVA.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mdkva/quran.git"
+  },
+  "license": "MIT"
+}
