@@ -4,7 +4,7 @@
 Clone the dataset repository into your local project directory:
 
 ```bash
-git clone [https://github.com/mdkva/quran.git](https://github.com/mdkva/quran.git)
+git clone https://github.com/mdkva/quran.git
 
 ```
 

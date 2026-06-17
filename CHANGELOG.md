@@ -1,3 +1,7 @@
+## [1.0.1] - 2026-06-17
+### Fixed
+- Readme
+
 ## [1.0.0] - 2026-06-17
 ### Added Quran in 28 Languages
 - Surah Wise + Verse Wise
